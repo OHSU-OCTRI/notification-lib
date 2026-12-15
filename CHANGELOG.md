@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Dependencies
+
+- Run `npm audit fix` to resolve vulnerabilities (CIS-3965)
+
 ## [3.0.0] - 2026-11-12
 
 ### Dependencies
