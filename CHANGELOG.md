@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Dependencies
 
 - Run `npm audit fix` to resolve vulnerabilities (CIS-3965)
-- Pin messaging-lib dependency to v1.0.1, from SNAPSHOT (CIS-3968)
+- Upgrade messaging-lib dependency from 1.0.0 to 1.0.1 (CIS-3968)
 
 ## [3.0.0] - 2026-11-12
 
