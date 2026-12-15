@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-15
+
 ### Dependencies
 
 - Run `npm audit fix` to resolve vulnerabilities (CIS-3965)
@@ -181,7 +183,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Use Spring Boot Autoconfiguration (CIS-3347)
 
-[unreleased]: https://github.com/OHSU-OCTRI/notification-lib/compare/v3.0.0...HEAD
+[unreleased]: https://github.com/OHSU-OCTRI/notification-lib/compare/v3.0.1...HEAD
+[3.0.1]: https://github.com/OHSU-OCTRI/notification-lib/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/OHSU-OCTRI/notification-lib/compare/v2.2.7...v3.0.0
 [2.2.7]: https://github.com/OHSU-OCTRI/notification-lib/compare/v2.2.6...v2.2.7
 [2.2.6]: https://github.com/OHSU-OCTRI/notification-lib/compare/v2.2.5...v2.2.6
